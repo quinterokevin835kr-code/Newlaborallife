@@ -1,3 +1,4 @@
+
 import { Router } from "express";
 
 import {
@@ -7,7 +8,6 @@ import {
     registrarEntrevista,
     generarEntrevista,
     finalizarEntrevista,
-    actualizarPuntaje,
     evaluarEntrevistaController
 } from "../controllers/entrevistas.controller.js";
 
@@ -98,19 +98,7 @@ router.put(
 
 
 // =====================================
-// Actualizar puntaje
-// =====================================
-
-router.put(
-    "/:entrevistaId/puntaje",
-    verificarToken,
-    verificarPropiedadEntrevista,
-    actualizarPuntaje
-);
-
-
-// =====================================
-// Evaluar entrevista
+// Evaluar entrevista con IA
 // =====================================
 
 router.put(
