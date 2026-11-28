@@ -1,0 +1,7 @@
+packages:
+  - "client"
+  - "server"
+
+allowBuilds:
+  '0': bcrypt
+  bcrypt: false

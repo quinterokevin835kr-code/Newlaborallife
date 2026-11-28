@@ -1,0 +1,11 @@
+git # Dependencias
+node_modules/
+
+# Variables de entorno (claves y contraseñas)
+.env
+*.env
+!.env.example
+
+# Compilados y registros
+dist/
+*.log
